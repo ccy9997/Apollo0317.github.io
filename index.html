@@ -1,63 +1,93 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的技术博客</title>
+    <link rel="stylesheet" href="assets/css/style.css">
     <style>
-        /* 定义网页的样式 */
+        /* 内联一些简单的样式，方便展示 */
         body {
             font-family: Arial, sans-serif;
-            background-color: lightblue;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
         }
-        h1 {
+        header {
+            background: #333;
+            color: #fff;
+            padding: 1rem;
             text-align: center;
-            color: white;
         }
-        h2 {
-            color: darkblue;
-        }
-        div {
-            margin: 20px;
-            padding: 10px;
-            border: 2px solid black;
-        }
-        ul {
-            list-style-type: none;
-        }
-        li {
-            margin: 10px;
-        }
-        a {
-            color: black;
+        header nav a {
+            color: #fff;
+            margin: 0 0.5rem;
             text-decoration: none;
         }
-        a:hover {
-            color: red;
+        header nav a:hover {
             text-decoration: underline;
+        }
+        main {
+            padding: 1rem;
+        }
+        .post-list {
+            list-style: none;
+            padding: 0;
+        }
+        .post-list li {
+            margin: 0.5rem 0;
+        }
+        .post-list a {
+            text-decoration: none;
+            color: #007BFF;
+        }
+        .post-list a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: #333;
+            color: #fff;
         }
     </style>
 </head>
 <body>
-    <h1>欢迎来到Apollo的学习资料网页</h1>
-    <div>
-        <h2>网页介绍</h2>
-        <p>这个网页是我用来存放学习资料的</p>
-    </div>
-    <div>
-        <h2>教材</h2>
-        <ul>
-            <li><a href="#">物理参考资料</a></li>
-            <li><a href="C程序设计语言 (Kernighan, Ritchie) (Z-Library).pdf">C语言资料</a></li>
-            <li><a href=""D:\start\learning resource\新视野大学英语（第3版）视听说教程  2.pdf"">英语视听说教程</a></li>
-        </ul>
-    </div>
-    <div>
-        <h2>习题</h2>
-        <ul>
-            <li><a href="https://www.dotcpp.com">c语言习题</a></li> 
-            <li><a href="https://www.w3schools.com/js/js_exercises.asp">JavaScript 习题</a></li>
-        </ul>
-    </div>
-        <script src="#"> </script>
-    <div>
-        <a href="test.html" target="_blank"><img src="厄尔尼诺.jpg" alt="显示失败" title="厄尔尼诺"</a>
-    </div>
+    <header>
+        <h1>我的技术博客</h1>
+        <nav>
+            <a href="index.html">主页</a>
+            <a href="about.html">关于</a>
+            <a href="#categories">分类</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>欢迎来到我的技术博客！</h2>
+            <p>分享编程经验、技术文章和项目案例。</p>
+        </section>
+        <section>
+            <h2>最新文章</h2>
+            <ul class="post-list">
+                <li><a href="blog/post1.html">文章标题 1 - 深入理解 JavaScript 异步机制</a></li>
+                <li><a href="blog/post2.html">文章标题 2 - 使用 GitHub Actions 自动化部署</a></li>
+                <li><a href="blog/post3.html">文章标题 3 - CSS Flexbox 布局详解</a></li>
+            </ul>
+        </section>
+        <section id="categories">
+            <h2>分类</h2>
+            <ul class="post-list">
+                <li><a href="categories/frontend.html">前端开发</a></li>
+                <li><a href="categories/backend.html">后端开发</a></li>
+                <li><a href="categories/devops.html">运维与部署</a></li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>© 2024 我的技术博客 | 由 GitHub Pages 提供支持</p>
+    </footer>
 </body>
 </html>
+
